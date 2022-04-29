@@ -1,0 +1,575 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "type": "ellipse",
+      "version": 2306,
+      "versionNonce": 727937512,
+      "isDeleted": false,
+      "id": "Le_WKbfqq6TnUPKiTzRso",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 836.8729607300107,
+      "y": -320,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "width": 28.83746739087801,
+      "height": 26.542135685451825,
+      "seed": 535296703,
+      "groupIds": [
+        "zGDlLAoegxJpRpVkeuk4u"
+      ],
+      "strokeSharpness": "sharp",
+      "boundElements": [
+        {
+          "id": "8WFE2ADsiedggGebiHm28",
+          "type": "arrow"
+        },
+        {
+          "id": "WvbOXyLR1rZj1_LxGOE4L",
+          "type": "arrow"
+        },
+        {
+          "id": "nzxdJAswSXF0IGaKdZUcK",
+          "type": "arrow"
+        },
+        {
+          "id": "kdoVxnCmqhzyOQu6_wmxG",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1649185363749,
+      "link": null,
+      "locked": false
+    },
+    {
+      "type": "line",
+      "version": 2376,
+      "versionNonce": 1144193176,
+      "isDeleted": false,
+      "id": "VrYy2fyMCyg85h2fJ9bXX",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 850.5299512501779,
+      "y": -292.91228183675963,
+      "strokeColor": "#000000",
+      "backgroundColor": "#ced4da",
+      "width": 1.4150044866392164,
+      "height": 32.17785011983354,
+      "seed": 783897777,
+      "groupIds": [
+        "zGDlLAoegxJpRpVkeuk4u"
+      ],
+      "strokeSharpness": "round",
+      "boundElements": [],
+      "updated": 1649185363749,
+      "link": null,
+      "locked": false,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -1.4150044866392164,
+          32.17785011983354
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "version": 2320,
+      "versionNonce": 216855784,
+      "isDeleted": false,
+      "id": "Xoeq8cgeVbEBgnT46fwnP",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 849.0093149999791,
+      "y": -259.729751112165,
+      "strokeColor": "#000000",
+      "backgroundColor": "#ced4da",
+      "width": 12.73774076999455,
+      "height": 19.623735886273092,
+      "seed": 867715807,
+      "groupIds": [
+        "zGDlLAoegxJpRpVkeuk4u"
+      ],
+      "strokeSharpness": "round",
+      "boundElements": [],
+      "updated": 1649185363749,
+      "link": null,
+      "locked": false,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          12.73774076999455,
+          19.623735886273092
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "version": 2297,
+      "versionNonce": 1425236888,
+      "isDeleted": false,
+      "id": "_b76OIRwNOasfl1K_3Xq-",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 846.8177878928966,
+      "y": -260.7085271423311,
+      "strokeColor": "#000000",
+      "backgroundColor": "#ced4da",
+      "width": 10.898775015411907,
+      "height": 18.230334521567336,
+      "seed": 988649105,
+      "groupIds": [
+        "zGDlLAoegxJpRpVkeuk4u"
+      ],
+      "strokeSharpness": "round",
+      "boundElements": [],
+      "updated": 1649185363346,
+      "link": null,
+      "locked": false,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -10.898775015411907,
+          18.230334521567336
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "version": 2359,
+      "versionNonce": 1010249112,
+      "isDeleted": false,
+      "id": "-fvnxYsIvvra3cJoAzMEa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 833.0683380140229,
+      "y": -274.01342918942174,
+      "strokeColor": "#000000",
+      "backgroundColor": "#ced4da",
+      "width": 16.840902433357453,
+      "height": 10.78651085125038,
+      "seed": 1699321599,
+      "groupIds": [
+        "zGDlLAoegxJpRpVkeuk4u"
+      ],
+      "strokeSharpness": "round",
+      "boundElements": [],
+      "updated": 1649185363749,
+      "link": null,
+      "locked": false,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          16.840902433357453,
+          -10.78651085125038
+        ]
+      ]
+    },
+    {
+      "type": "line",
+      "version": 2410,
+      "versionNonce": 676206568,
+      "isDeleted": false,
+      "id": "CM0qzOTk3HaikFofZNvBg",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 849.2846045225948,
+      "y": -285.81749624161466,
+      "strokeColor": "#000000",
+      "backgroundColor": "#ced4da",
+      "width": 12.047557590361295,
+      "height": 14.35525293595273,
+      "seed": 520002673,
+      "groupIds": [
+        "zGDlLAoegxJpRpVkeuk4u"
+      ],
+      "strokeSharpness": "round",
+      "boundElements": [],
+      "updated": 1649185363749,
+      "link": null,
+      "locked": false,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          12.047557590361295,
+          14.35525293595273
+        ]
+      ]
+    },
+    {
+      "type": "rectangle",
+      "version": 1499,
+      "versionNonce": 1702723992,
+      "isDeleted": false,
+      "id": "U_en3_IzrFVH5W06IHmrq",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 660,
+      "y": 60,
+      "strokeColor": "#000000",
+      "backgroundColor": "#eeeeee",
+      "width": 378.4238588190882,
+      "height": 240,
+      "seed": 697226769,
+      "groupIds": [
+        "cSu_hG-r4G94pw6PWCZda"
+      ],
+      "strokeSharpness": "sharp",
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "MbxePAtqar3mHhcvO5YU0"
+        },
+        {
+          "id": "nzxdJAswSXF0IGaKdZUcK",
+          "type": "arrow"
+        },
+        {
+          "id": "kdoVxnCmqhzyOQu6_wmxG",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1649185299067,
+      "link": null,
+      "locked": false
+    },
+    {
+      "type": "text",
+      "version": 120,
+      "versionNonce": 613264872,
+      "isDeleted": false,
+      "id": "MbxePAtqar3mHhcvO5YU0",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 665,
+      "y": 129,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "width": 368,
+      "height": 102,
+      "seed": 1377281649,
+      "groupIds": [
+        "cSu_hG-r4G94pw6PWCZda"
+      ],
+      "strokeSharpness": "sharp",
+      "boundElements": [],
+      "updated": 1649185359695,
+      "link": null,
+      "locked": false,
+      "fontSize": 26.43030596188401,
+      "fontFamily": 1,
+      "text": "MATDAQ \nStock Exchange",
+      "baseline": 83,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "U_en3_IzrFVH5W06IHmrq",
+      "originalText": "MATDAQ \nStock Exchange"
+    },
+    {
+      "type": "arrow",
+      "version": 363,
+      "versionNonce": 1311084264,
+      "isDeleted": false,
+      "id": "nzxdJAswSXF0IGaKdZUcK",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "dashed",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 830.2380873013665,
+      "y": -295.22833160946516,
+      "strokeColor": "#000000",
+      "backgroundColor": "#ced4da",
+      "width": 88.23808730136648,
+      "height": 345.5876728005348,
+      "seed": 19075871,
+      "groupIds": [],
+      "strokeSharpness": "round",
+      "boundElements": [],
+      "updated": 1649185363748,
+      "link": null,
+      "locked": false,
+      "startBinding": {
+        "elementId": "Le_WKbfqq6TnUPKiTzRso",
+        "gap": 9.850062059628284,
+        "focus": 0.7128761986383918
+      },
+      "endBinding": {
+        "elementId": "U_en3_IzrFVH5W06IHmrq",
+        "gap": 9.64065880893033,
+        "focus": -0.5362172467221156
+      },
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -88.23808730136648,
+          118.22833160946516
+        ],
+        [
+          -85.13363094078284,
+          345.5876728005348
+        ]
+      ]
+    },
+    {
+      "type": "rectangle",
+      "version": 287,
+      "versionNonce": 529156500,
+      "isDeleted": false,
+      "id": "v4jmSK0jPQFW48C5urjC0",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 660,
+      "y": -180,
+      "strokeColor": "#000000",
+      "backgroundColor": "#e4e7eb",
+      "width": 156,
+      "height": 120,
+      "seed": 603335313,
+      "groupIds": [],
+      "strokeSharpness": "round",
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "-7Ev6fmCIJd6qanKbBjfF"
+        }
+      ],
+      "updated": 1651239677536,
+      "link": null,
+      "locked": false
+    },
+    {
+      "type": "arrow",
+      "version": 207,
+      "versionNonce": 1005400984,
+      "isDeleted": false,
+      "id": "kdoVxnCmqhzyOQu6_wmxG",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "dashed",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 960,
+      "y": 40.44561330191822,
+      "strokeColor": "#000000",
+      "backgroundColor": "#e4e7eb",
+      "width": 79.15803623227862,
+      "height": 340.23011155820717,
+      "seed": 1764962399,
+      "groupIds": [],
+      "strokeSharpness": "round",
+      "boundElements": [],
+      "updated": 1649185363748,
+      "link": null,
+      "locked": false,
+      "startBinding": {
+        "elementId": "U_en3_IzrFVH5W06IHmrq",
+        "focus": 0.5946029651950742,
+        "gap": 19.55438669808177
+      },
+      "endBinding": {
+        "elementId": "Le_WKbfqq6TnUPKiTzRso",
+        "gap": 15.999999999999979,
+        "focus": -1.531993282995718
+      },
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -5.523809523809518,
+          -219.29927189547695
+        ],
+        [
+          -79.15803623227862,
+          -340.23011155820717
+        ]
+      ]
+    },
+    {
+      "type": "rectangle",
+      "version": 327,
+      "versionNonce": 363043116,
+      "isDeleted": false,
+      "id": "jfGhwlwCSx4Cbk6LxN5t-",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 900,
+      "y": -180,
+      "strokeColor": "#000000",
+      "backgroundColor": "#e4e7eb",
+      "width": 156,
+      "height": 114,
+      "seed": 1774450072,
+      "groupIds": [],
+      "strokeSharpness": "round",
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "eAXRtVgxo3b5XDRppeRkm"
+        }
+      ],
+      "updated": 1651239678821,
+      "link": null,
+      "locked": false
+    },
+    {
+      "type": "text",
+      "version": 38,
+      "versionNonce": 1949857172,
+      "isDeleted": false,
+      "id": "eAXRtVgxo3b5XDRppeRkm",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 905,
+      "y": -154.5,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "width": 146,
+      "height": 63,
+      "seed": 537488280,
+      "groupIds": [],
+      "strokeSharpness": "sharp",
+      "boundElements": [],
+      "updated": 1651239681085,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 1,
+      "text": "Receives real-time\ninformation about\nstocks",
+      "baseline": 57,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "jfGhwlwCSx4Cbk6LxN5t-",
+      "originalText": "Receives real-time information about stocks"
+    },
+    {
+      "type": "text",
+      "version": 29,
+      "versionNonce": 742902188,
+      "isDeleted": false,
+      "id": "-7Ev6fmCIJd6qanKbBjfF",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 665,
+      "y": -162,
+      "strokeColor": "#000000",
+      "backgroundColor": "transparent",
+      "width": 146,
+      "height": 84,
+      "seed": 1775038440,
+      "groupIds": [],
+      "strokeSharpness": "sharp",
+      "boundElements": [],
+      "updated": 1651239677536,
+      "link": null,
+      "locked": false,
+      "fontSize": 16,
+      "fontFamily": 1,
+      "text": "Sends order \nrequests to buy \nor sell some stock\nat the exchange",
+      "baseline": 78,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "v4jmSK0jPQFW48C5urjC0",
+      "originalText": "Sends order requests to buy or sell some stock at the exchange"
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
