@@ -15,22 +15,27 @@
 
 ## Explanation 
 
-### Order Request Service
+### Order Request Service - Ilija
 
-### Price Display Service
+### Price Display Service - Dimitrije
 
-### User Service
+### User Service - Dimitrije
 
 - Each user should have:
   - Unique id 
   - Money amount
+  - Something more???
 - User service should support:
   - Basic authentication
   - Get money for user
   - Decrement money amount
-- Recommended storage is `Redis`
+- For now implement each feature as an HTTP endpoint (e.g. REST)
+- Use `Redis` as storage
 
-### Matching Engine
+### Matching Engine - Ilija
+
+- Ignore how you will receive or send the data out
+- Focus on implementing a limit order book
 
 ### Event Log Service
 
